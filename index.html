@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Sowmiya Muthusamy | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+body{
+background:#0b0b0b;
+color:#f5f5f5;
+overflow-x:hidden;
+background-image:
+radial-gradient(circle at top left,rgba(255,255,255,.05),transparent 30%),
+radial-gradient(circle at bottom right,rgba(255,255,255,.03),transparent 30%);
+}
+nav{
+position:fixed;top:20px;left:50%;transform:translateX(-50%);
+width:90%;padding:18px 40px;
+display:flex;justify-content:space-between;align-items:center;
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(18px);
+border:1px solid rgba(255,255,255,.12);
+border-radius:50px;
+z-index:9999;
+}
+.logo{font-size:22px;font-weight:700;color:#fff}
+nav ul{display:flex;gap:28px;list-style:none}
+nav a{text-decoration:none;color:#ddd;transition:.3s}
+nav a:hover{color:#fff}
+.hero{
+min-height:100vh;
+padding:170px 8% 80px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+.left{width:55%}
+.left h4{font-weight:400;color:#d6d6d6}
+.left h1{font-size:68px;line-height:1.1;margin:15px 0}
+#typing{height:42px;font-size:28px;font-weight:600;color:#fff;margin-bottom:20px}
+.left p{color:#c8c8c8;line-height:1.9;max-width:620px}
+.buttons{margin-top:35px;display:flex;gap:18px}
+.btn{padding:15px 34px;border-radius:40px;text-decoration:none;font-weight:600;transition:.3s}
+.primary{background:#fff;color:#111}
+.secondary{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.18);color:#fff}
+.btn:hover{transform:translateY(-5px)}
+.right{
+width:40%;
+display:flex;
+justify-content:center;
+align-items:center;
+padding-top:80px;
+}
+.card{
+width:320px;
+height:400px;
+background:rgba(255,255,255,.04);
+border:1px solid rgba(255,255,255,.12);
+backdrop-filter:blur(18px);
+border-radius:24px;
+overflow:hidden;
+box-shadow:0 20px 40px rgba(0,0,0,.45);
+}
+.card img{
+width:100%;
+height:100%;
+object-fit:contain;
+padding:8px;
+}
+@media(max-width:900px){
+nav ul{display:none}
+.hero{flex-direction:column-reverse;text-align:center;padding-top:140px}
+.left,.right{width:100%}
+.left h1{font-size:46px}
+.buttons{justify-content:center}
+.right{padding-top:20px}
+.card{width:260px;height:330px;margin-bottom:30px}
+}
+</style>
+</head>
+<body>
+<nav>
+<div class="logo">Sowmiya Muthusamy</div>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="resume.html">Resume</a></li>
+<li><a href="internship.html">Internship</a></li>
+<li><a href="project.html">Projects</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="left">
+<h4>Hello, I'm</h4>
+<h1>Sowmiya Muthusamy</h1>
+<div id="typing"></div>
+<p>Computer Science Engineering student passionate about creating clean software, data-driven solutions, and modern web applications.</p>
+<div class="buttons">
+<a class="btn primary" href="C:\Users\dell\Downloads\SOWMIYA MUTHUSAMY-RESUME.pdf" target="_blank">View Resume</a>
+<a class="btn secondary" href="C:\Users\dell\Downloads\SOWMIYA MUTHUSAMY-RESUME.pdf" download>Download Resume</a>
+</div>
+</div>
+<div class="right">
+<div class="card">
+<img src="C:\Users\dell\Pictures\p_photo.png" alt="Sowmiya Muthusamy">
+</div>
+</div>
+</section>
+
+<script>
+const roles=["Software Developer","Data Analyst","Frontend Developer"];
+let i=0,j=0;
+const t=document.getElementById("typing");
+(function type(){
+ const s=roles[i];
+ t.textContent=s.substring(0,j++);
+ if(j<=s.length){setTimeout(type,90);}
+ else{setTimeout(()=>{j=0;i=(i+1)%roles.length;type();},1200);}
+})();
+</script>
+</body>
+</html>
